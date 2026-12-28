@@ -1,5 +1,11 @@
 # 🧬 OncoGene-ML
 
+## Live Application
+
+[Launch OncoGene-ML](https://oncogene-ml.streamlit.app/)
+
+An interactive bioinformatics and machine learning
+application for lung tissue classification.
 ### Lung Cancer Gene Expression Classification Using Machine Learning
 
 ## Project Overview
