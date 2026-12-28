@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# macOS system files
+.DS_Store
+
+# IDE settings
+.vscode/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Sensitive information
+.env
+.streamlit/secrets.toml
+data/demo/
